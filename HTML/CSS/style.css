@@ -1,0 +1,103 @@
+#box
+{
+    width:40%;
+    height:400px;
+    background-color: #953939;
+
+}
+#parent
+{
+    width:60%;
+    height: 500px;
+    background-color: crimson;
+    
+}
+#p
+{
+    color: #953939;
+    text-align: justify;
+    text-transform: uppercase;
+    text-decoration: overline red dashed 0.1px ;
+    text-shadow:red 20px 10px 5px;
+}
+h1
+{
+    color: hsl(0, 10%, 39%);
+    text-shadow: rgb(125, 101, 71)  20px 10px 5px ;
+
+}
+#s 
+{
+    /*font-size: 25px; font size is not used in px
+    font family is number of fonts the first first one is applied*/
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase;
+    background-image:url(img2.jpeg) ;
+    background-position: initial;
+    
+
+
+    background-size: cover;
+}
+#a{
+    background-color: #953939;
+}
+#box
+{
+    width:40%;
+    height:400px;
+    background-color: #953939;
+
+}
+#parent
+{
+    width:60%;
+    height: 500px;
+    background-color: crimson;
+    
+}
+#r
+{
+    margin-left: 300px;
+    width:50%;
+    height:10em;
+    background-color: rgb(0, 247, 255);
+    border: red dotted 5px;
+
+ 
+}
+#i
+{
+    width:400px;
+    height:200px;
+
+    
+}
+#t
+{
+    width:50%;
+    margin:50px 100px;/*top right bottom left and auto is to automated center the element*/
+    margin:auto;
+    padding:50px;
+    background-color: crimson;
+    border: red solid 10px;
+
+}
+#a1
+{
+    width:500px; height:300px;
+    background-color: rgb(123, 123, 141);
+    position: relative;
+    bottom: 50px;
+    left: 500px;
+}
+#a2
+{ width:300px;height:300px;
+  background-color: rgb(149, 95, 95);
+  bottom: 400px;
+  position:relative;
+  left: 100px;
+
+}
+

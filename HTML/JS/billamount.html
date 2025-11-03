@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+     var bill=Number(prompt("Enter your bill amount:"))  
+     var member_status=prompt("Are you a member(yes/no)")
+     if(bill<2000)
+     {
+        console.log("no discount")
+        console.log("Purchase for",2000-bill,"to get discount")
+     }
+     else if( bill>=2000 && bill<=5000)
+     {    if(member_status.lower()=="yes")
+         var disc=(15/100)*bill
+          else
+          var disc=(10/100)*bill
+          console.log("congrats,you got discont of ",disc)
+          console.log("Net payable",bill-disc)
+     }
+     else if( bill>=5000 && bill<=10000)
+     { if(member_status.lower()=="yes")
+         var disc=(20/100)*bill
+          console.log("congrats,you got discont of ",disc)
+          console.log("Net payable",bill-disc)
+        
+     }
+     else if(bill>10000)
+     {if(member_status.toLowerCase=="yes")
+         var disc=(25/100)*bill
+          console.log("congrats,you got discont of ",disc)
+          console.log("Net payable",bill-disc)
+        
+     }
+     else
+     {
+        console.log("no bill amount is paid")
+     }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

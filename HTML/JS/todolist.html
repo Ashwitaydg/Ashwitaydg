@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <h2>simple todo list powered DOM Manipulation</h2>
+    <Label>enter the task:</Label><input type="text"><br><br>
+    <button onclick="Addtask()">Add task</button>
+    <ol>
+        <li>Team Registration<input type="checkbox"></li>
+        <li>complete assignment<input type="checkbox"></li>
+    </ol>
+    <script>
+        function Addtask()
+        { //extract value from input
+            let inp=document.querySelector('#Useinput')
+            console.log(inp.value);
+            inp.value=""
+            //2.create new li
+            let newitem=document.createElement("li")
+            //3.set value to newitem
+          //newitem.textContent=inp.value
+          newitem.innerHTML=inp.value+"<input type='checkbox'>"
+            //4.add created li to the existing list
+            let list=document.querySelector('#list')
+            list.append(newitem)
+            //clear the textbox for next item entry
+            inp="value"
+        }
+     </script>
+</body>
+</html>

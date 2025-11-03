@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2> login</h2>
+    <form action="submit.html" method="POST">
+        <!---action will be a backend route where data will be stored-->
+        <label>Name</label><input name="username" type="text"><br><br>
+        <label>Password</label><input name="userpass" type ="password"><br><br>
+        <input type="submit">
+    </form>
+    <br>
+    <form>
+        <label>choose one</label><input type="radio"><br><br>
+        <label>upload file</label><input type="file"><br><br>
+        <label> choose the date</label><input type="date"><br><br>
+        <label>choose the color</label><input type="color"><br><br>
+        <label> the search</label><input type="search"><br><br>
+        <label>select the range</label> <input  type="range"><br><br>
+        <label>select the number</label> <input  type="number"><br><br>
+        <label>tel</label><input type="tel"><br><br>
+        <label > Address</label><br>
+  <textarea name="address" rows="6" cols="50"></textarea><br><br>
+       <label for="country">Choose your country:</label>
+      <select id="country" name="country"> 
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+    <option value="australia">Australia</option>
+  </select>
+  <label for="browser">Choose your browser:</label>
+  <input list="browsers" id="browser" name="browser">
+
+  <datalist id="browsers">
+    <option value="Google Chrome">
+    <option value="Mozilla Firefox">
+    <option value="Microsoft Edge">
+    <option value="Safari">
+    <option value="Opera">
+  </datalist>
+         
+    </form>
+
+</body>
+</html>

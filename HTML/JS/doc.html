@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1 onclick="changeCase('u')" ondblclick="changeCase('l')">DOM Manipulation</h1><!---Document Object Model-->
+    <p id="para">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi eveniet natus, ut beatae est iste quas odio dignissimos repellat. Accusantium labore officiis alias, aut id nostrum eius omnis commodi libero eligendi odio delectus expedita reiciendis, itaque quaerat atque earum consectetur sapiente perspiciatis ullam. Excepturi ratione deleniti, exercitationem voluptatum animi iure. Quam molestiae tempora consequuntur officia recusandae dolores natus sed, itaque aperiam? Quaerat, incidunt similique ad dicta enim corporis voluptas doloremque eligendi nisi voluptate quia recusandae nulla illum obcaecati officia? Repudiandae distinctio aliquid sint saepe culpa eum corrupti consectetur obcaecati, reiciendis molestias ipsum, dignissimos nam natus voluptatum! Enim nisi provident impedit.</p>
+    <img src="img2.jpeg">
+    
+    <script>
+        
+        let para=document.getElementById("para")
+        let changeCase=(ulcase)=>
+        {
+            if(ulcase=='u')
+            para.style.textTransform="lowercase"
+            else
+            para.style.textTransform="Uppercase"
+        }
+    
+    </script>
+     
+</head>
+<body>
+    
+</body>
+</html>

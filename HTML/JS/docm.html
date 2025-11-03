@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <h1 id="head">DOM Manipulation</h1><!---Document Object Model-->
+    <p id="para">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi eveniet natus, ut beatae est iste quas odio dignissimos repellat. Accusantium labore officiis alias, aut id nostrum eius omnis commodi libero eligendi odio delectus expedita reiciendis, itaque quaerat atque earum consectetur sapiente perspiciatis ullam. Excepturi ratione deleniti, exercitationem voluptatum animi iure. Quam molestiae tempora consequuntur officia recusandae dolores natus sed, itaque aperiam? Quaerat, incidunt similique ad dicta enim corporis voluptas doloremque eligendi nisi voluptate quia recusandae nulla illum obcaecati officia? Repudiandae distinctio aliquid sint saepe culpa eum corrupti consectetur obcaecati, reiciendis molestias ipsum, dignissimos nam natus voluptatum! Enim nisi provident impedit.</p>
+    <div id="d">division</div>
+    <button onclick="bgChange('red')">red</button>
+    <button onclick="bgChange('blue')">blue</button>
+    <button onclick="bgChange('green')">green</button>
+    
+
+     <script>
+        //access html element
+        let ele=document.getElementById("head")
+        console.log("element:",ele);//<h1 id="heading">DOM Manipulation</h1>
+        console.log("content:",ele.textContent);
+        ele.textContent="new element"//change the content
+        let div=document.getElementById("d")
+        div.innerHTML="<h1> division content<u>"
+       let para=document.getElementById("para")
+       para.style.color="red"
+       para.style.backgroundColor="lightgreen"
+       para.style.textDecoration="Underline solid blue"
+       let bgChange=(newcolor,s)=>
+       {
+        para.style.backgroundColor=newcolor
+        para.style.color=s
+       }
+
+     </script>
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset> 
+        <legend>Event Details</legend>
+    
+    <h2>Fest Registration</h2>
+    <label>Name</label><input placeholder="username" type="text"required><br><br>
+    <label > Address</label>
+    <textarea name="address" rows="6" cols="50"></textarea><br><br>
+     <label>Age</label> <input placeholder="age" type="number" required><br><br>
+     <label>Gender</label><br><br>
+     <input  name="gender"type="radio"> Male
+     <input  name="gender"type="radio"> FeMale
+     <input  name="gender"type="radio"> other<br><br>
+     <label>choose the event </label><input name="Quiz"type="checkbox"> Quiz
+     <input name="Drama"type="checkbox"> Drama <br><br>
+     <label> choose a file</label><input type="file" accept="image/*"><br><br>
+      
+       <label for="country">Choose your country:</label>
+       <input list="c" id="country" name="country">
+
+     <datalist id="c" name="country">
+    <option value="India">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+    <option value="australia">Australia</option>
+  </datalist>
+         <label for="browser">Choose your browser:</label>
+  <input list="browsers" id="browser" name="browser">
+
+  <datalist id="browsers">
+    <option value="Google Chrome">
+    <option value="Mozilla Firefox">
+    <option value="Microsoft Edge">
+    <option value="Safari">
+    <option value="Opera">
+  </datalist>
+    </fieldset>
+     <button type="submit">Register</button>
+</body>
+</html>
